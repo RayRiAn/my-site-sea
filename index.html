@@ -3,8 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Мем-лаборатория</title>
-    <!-- Подключаем шрифты Google -->
+    <title>Море-лаборатория</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;900&family=Roboto:ital,wght@0,300;0,400;0,700;1,400&display=swap" rel="stylesheet">
@@ -14,62 +13,65 @@
             font-family: 'Roboto', sans-serif;
             margin: 0;
             padding: 0;
-            background-color: #0d1117; /* Тёмный фон, как в GitHub */
-            color: #c9d1d9;
+            background-color: #03111e; /* Глубокий тёмно-синий, почти ночное море */
+            color: #a9d6e5; /* Светло-голубой, как пена */
             line-height: 1.6;
         }
 
         /* --- ШАПКА --- */
         header {
-            background-color: #161b22;
+            background-color: #0a1f2e;
             padding: 40px 20px;
             text-align: center;
-            border-bottom: 3px solid #b57bee; /* Нежная фиолетовая полоска */
-            box-shadow: 0 4px 15px rgba(181, 123, 238, 0.3); /* Свечение в тон */
+            border-bottom: 3px solid #00b4ff; /* Неоново-голубая полоска */
+            box-shadow: 0 4px 20px rgba(0, 180, 255, 0.4);
         }
         h1 {
             font-family: 'Montserrat', sans-serif;
             font-weight: 900;
             font-size: 2.5em;
             margin: 0 0 15px 0;
-            /* Градиент из нежного фиолетового в белый */
-            background: linear-gradient(90deg, #b57bee, #e0c3fc); 
+            background: linear-gradient(90deg, #00d4ff, #7bdcff, #ffffff);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
-            text-shadow: 0 0 20px rgba(181, 123, 238, 0.5);
+            text-shadow: 0 0 25px rgba(0, 180, 255, 0.6);
+            letter-spacing: 2px;
         }
         nav a {
-            color: #c9d1d9;
+            color: #a9d6e5;
             text-decoration: none;
             margin: 0 15px;
             font-weight: 700;
             font-family: 'Montserrat', sans-serif;
             transition: all 0.3s ease;
+            text-transform: uppercase;
+            font-size: 0.9em;
         }
         nav a:hover {
-            color: #b57bee;
-            text-shadow: 0 0 10px #b57bee;
+            color: #00d4ff;
+            text-shadow: 0 0 12px #00b4ff;
         }
 
         /* --- ОСНОВНОЙ КОНТЕНТ --- */
         main {
             max-width: 800px;
             margin: 40px auto;
-            background: #161b22;
+            background: #0a1f2e;
             padding: 40px;
             border-radius: 12px;
-            border: 1px solid #30363d;
-            box-shadow: 0 0 30px rgba(0, 0, 0, 0.5);
+            border: 1px solid #1e4a6b;
+            box-shadow: 0 0 40px rgba(0, 100, 180, 0.25);
         }
         h2 {
             font-family: 'Montserrat', sans-serif;
             font-weight: 700;
-            color: #b57bee; /* Нежный фиолетовый */
-            border-bottom: 2px solid #b57bee;
+            color: #00d4ff;
+            border-bottom: 2px solid #0077b6;
             padding-bottom: 10px;
             margin-top: 40px;
             text-transform: uppercase;
-            letter-spacing: 1px;
+            letter-spacing: 1.5px;
+            text-shadow: 0 0 8px rgba(0, 200, 255, 0.3);
         }
         p {
             font-weight: 300;
@@ -78,35 +80,35 @@
         strong {
             color: #ffffff;
             font-weight: 700;
+            text-shadow: 0 0 6px rgba(0, 200, 255, 0.4);
         }
 
-        /* --- БЛОКИ С МЕМАМИ --- */
+        /* --- БЛОКИ С "МЕМАМИ" (морскими фактами) --- */
         .meme-block {
-            background: #0d1117;
-            border-left: 5px solid #b57bee; /* Фиолетовая полоска */
+            background: #03111e;
+            border-left: 5px solid #00b4ff;
             padding: 20px;
             margin: 20px 0;
             border-radius: 8px;
             transition: all 0.3s ease;
         }
         .meme-block:hover {
-            /* При наведении становится чуть светлее и добавляет свечение */
-            background: #1a2029; 
-            box-shadow: 0 0 20px rgba(181, 123, 238, 0.3);
+            background: #0d2940;
+            box-shadow: 0 0 25px rgba(0, 180, 255, 0.35);
             transform: translateX(5px);
         }
         .meme-block em {
-            color: #8b949e;
+            color: #5fa8c9;
         }
 
         /* --- КОД (шпаргалка) --- */
         code {
-            background: #21262d;
+            background: #0d2940;
             padding: 3px 8px;
             border-radius: 5px;
             font-family: 'Courier New', monospace;
-            color: #b57bee;
-            border: 1px solid #30363d;
+            color: #00e5ff;
+            border: 1px solid #1e4a6b;
         }
 
         /* --- СПИСКИ --- */
@@ -117,14 +119,14 @@
             margin-bottom: 10px;
         }
 
-        /* --- ССЫЛКИ В КОНТАКТАХ --- */
+        /* --- ССЫЛКИ --- */
         a {
-            color: #b57bee;
+            color: #00d4ff;
             text-decoration: none;
             transition: color 0.3s ease;
         }
         a:hover {
-            color: #e0c3fc; /* Светло-фиолетовый при наведении */
+            color: #7bdcff;
             text-decoration: underline;
         }
 
@@ -132,10 +134,10 @@
         footer {
             text-align: center;
             padding: 30px;
-            background: #161b22;
-            color: #8b949e;
+            background: #0a1f2e;
+            color: #5fa8c9;
             margin-top: 60px;
-            border-top: 1px solid #30363d;
+            border-top: 1px solid #1e4a6b;
             font-size: 0.9em;
         }
     </style>
@@ -143,10 +145,10 @@
 <body>
 
     <header>
-        <h1>Мем-лаборатория</h1>
+        <h1>Море-лаборатория</h1>
         <nav>
-            <a href="#what-is">Что такое мем?</a>
-            <a href="#types">Виды мемов</a>
+            <a href="#what-is">Что такое море?</a>
+            <a href="#types">Виды морей</a>
             <a href="#contacts">Контакты</a>
         </nav>
     </header>
@@ -154,48 +156,48 @@
     <main>
         <!-- Раздел 1 -->
         <section id="what-is">
-            <h2>ЧТО ТАКОЕ МЕМ?</h2>
-            <p><strong>Мем</strong> — это единица культурной информации, распространяемая от человека к человеку. В современном интернете это чаще всего смешная картинка, фраза или видео, которые быстро набирают популярность.</p>
-            <p>Мемы создают чувство общности. Если ты понимаешь мем, значит ты "в теме".</p>
+            <h2>ЧТО ТАКОЕ МОРЕ?</h2>
+            <p><strong>Море</strong> — это часть Мирового океана, обособленная сушей или возвышениями подводного рельефа. Моря бывают окраинные, внутренние и межостровные.</p>
+            <p>Море — это не просто вода. Это климат, жизнь, история и бесконечное вдохновение. Если ты слышишь шум прибоя — ты «в теме».</p>
         </section>
 
         <!-- Раздел 2 -->
         <section id="types">
-            <h2>ВИДЫ МЕМОВ (КЛАССИФИКАЦИЯ)</h2>
-            <p>Как и в программировании, в мемах есть свои "типы данных" и "структуры":</p>
-            
+            <h2>ВИДЫ МОРЕЙ (КЛАССИФИКАЦИЯ)</h2>
+            <p>Как и в океанологии, у морей есть свои «типы данных» и «структуры»:</p>
+
             <div class="meme-block">
-                <strong>1. Классические картинки (Image Macros):</strong> Текст сверху и снизу картинки. 
-                <br><em>Пример: "Я не ленивый, я в энергосберегающем режиме".</em>
+                <strong>1. Окраинные моря:</strong> Прилегают к материку и слабо обособлены от океана.
+                <br><em>Пример: Баренцево, Охотское, Японское.</em>
             </div>
 
             <div class="meme-block">
-                <strong>2. Реакции (Reaction):</strong> Картинка, которая выражает эмоцию на какое-то событие.
-                <br><em>Пример: Кот с удивленными глазами на фразу "Дедлайн завтра".</em>
+                <strong>2. Внутренние моря:</strong> Глубоко вдаются в сушу и соединены с океаном проливами.
+                <br><em>Пример: Средиземное, Чёрное, Балтийское.</em>
             </div>
 
             <div class="meme-block">
-                <strong>3. Текстовые мемы (Copy-pasta):</strong> Длинные истории, которые копируются из чата в чат.
-                <br><em>Пример: "Я не проиграл, я просто нашел 1000 способов, как не надо играть".</em>
+                <strong>3. Межостровные моря:</strong> Окружены островами и частично обособлены от океана.
+                <br><em>Пример: Яванское, Сулавеси, Филиппинское.</em>
             </div>
         </section>
 
         <!-- Раздел 3: Шпаргалка -->
         <section id="code">
-            <h2>ШПАРГАЛКА: КАК ДЕЛАТЬ МЕМЫ</h2>
-            <p>Любой мем строится по определенным правилам (своеобразный "синтаксис"):</p>
+            <h2>ШПАРГАЛКА: КАК ЧИТАТЬ МОРЕ</h2>
+            <p>У моря тоже есть свой «синтаксис» — по нему можно понять его характер:</p>
             <ul>
-                <li><strong>Шебанг (Shebang):</strong> Главная шутка должна быть в первой строке или на картинке. <code>#!мем/шутка</code></li>
-                <li><strong>Переменные:</strong> Меняй контекст. <code>Ситуация = "Учёба"</code>, <code>Реакция = "Смех сквозь слёзы"</code>.</li>
-                <li><strong>Условия:</strong> Если шутка смешная, то мем заходит. <br> <code>if [ "$Шутка" == "Смешная" ]; then echo "Виральный мем"; fi</code></li>
-                <li><strong>Циклы:</strong> Мемы можно повторять. <br> <code>for i in {1..100}; do echo "Репост"; done</code></li>
+                <li><strong>Шебанг (Shebang):</strong> Первая линия — это прибой. <code>#!/море/волна</code></li>
+                <li><strong>Переменные:</strong> Меняй солёность и температуру. <code>Солёность = 35 ‰</code>, <code>Температура = +18 °C</code>.</li>
+                <li><strong>Условия:</strong> Если ветер сильный, то волны высокие. <br> <code>if [ "$Ветер" == "Сильный" ]; then echo "Шторм"; fi</code></li>
+                <li><strong>Циклы:</strong> Приливы повторяются. <br> <code>for i in {1..2}; do echo "Прилив/Отлив"; done</code></li>
             </ul>
         </section>
 
         <!-- Раздел 4: Контакты -->
         <section id="contacts">
             <h2>МОИ КОНТАКТЫ</h2>
-            <p>Если у тебя есть крутой мем, скидывай мне:</p>
+            <p>Если у тебя есть фото моря или крутой факт, скидывай:</p>
             <ul>
                 <li><strong>Telegram:</strong> @Anxt_vi</li>
                 <li><strong>GitHub:</strong> <a href="https://github.com/RayRiAn" target="_blank">RayRiAn</a></li>
